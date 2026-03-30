@@ -1,0 +1,36 @@
+Host: test.rebex.net
+HTTP Service : Server: Microsoft-IIS/10.0
+HTTPS Service: Server: Microsoft-IIS/10.0
+FTP Service  : Unknown
+Response Time: 4.66 sec
+----------------------------------
+Host: apache.org
+HTTP Service : Server: Varnish
+HTTPS Service: Server: Varnish
+FTP Service  : Unavailable
+Response Time: 6.95 sec
+----------------------------------
+Host: nginx.org
+HTTP Service : Server: nginx/1.29.3
+HTTPS Service: Server: nginx/1.29.3
+FTP Service  : Unavailable
+Response Time: 7.11 sec
+----------------------------------
+Host: httpbin.org
+HTTP Service : Server: gunicorn/19.9.0
+HTTPS Service: Server: gunicorn/19.9.0
+FTP Service  : Unavailable
+Response Time: 7.61 sec
+----------------------------------
+Host: ftp.debian.org
+HTTP Service : Server: Apache
+HTTPS Service: Server: Apache
+FTP Service  : Unavailable
+Response Time: 8.77 sec
+----------------------------------
+Host: speedtest.tele2.net
+HTTP Service : Server: nginx
+HTTPS Service: Server: nginx
+FTP Service  : Unavailable
+Response Time: 14.41 sec
+----------------------------------
