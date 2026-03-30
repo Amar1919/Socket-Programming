@@ -1,36 +1,68 @@
-Host: test.rebex.net
-HTTP Service : Server: Microsoft-IIS/10.0
-HTTPS Service: Server: Microsoft-IIS/10.0
-FTP Service  : Unknown
-Response Time: 4.66 sec
-----------------------------------
+Web Server Fingerprinting Results
+============================================================
+
+Host: 144.24.100.167
+HTTP Service : Unavailable
+HTTPS Service: Unavailable
+FTP Service  : Unavailable
+FTPS Service : Unavailable
+Primary Guess: Unknown
+Response Time: 20.1 sec
+------------------------------------------------------------
 Host: apache.org
 HTTP Service : Server: Varnish
-HTTPS Service: Server: Varnish
+HTTPS Service: Unavailable
 FTP Service  : Unavailable
-Response Time: 6.95 sec
-----------------------------------
-Host: nginx.org
-HTTP Service : Server: nginx/1.29.3
-HTTPS Service: Server: nginx/1.29.3
-FTP Service  : Unavailable
-Response Time: 7.11 sec
-----------------------------------
-Host: httpbin.org
-HTTP Service : Server: gunicorn/19.9.0
-HTTPS Service: Server: gunicorn/19.9.0
-FTP Service  : Unavailable
-Response Time: 7.61 sec
-----------------------------------
+FTPS Service : Unavailable
+Primary Guess: Server: Varnish
+Response Time: 20.43 sec
+------------------------------------------------------------
 Host: ftp.debian.org
 HTTP Service : Server: Apache
 HTTPS Service: Server: Apache
 FTP Service  : Unavailable
-Response Time: 8.77 sec
-----------------------------------
+FTPS Service : Unavailable
+Primary Guess: Server: Apache
+Response Time: 41.1 sec
+------------------------------------------------------------
+Host: httpbin.org
+HTTP Service : Server: gunicorn/19.9.0
+HTTPS Service: Server: gunicorn/19.9.0
+FTP Service  : Unavailable
+FTPS Service : Unavailable
+Primary Guess: Server: gunicorn/19.9.0
+Response Time: 122.16 sec
+------------------------------------------------------------
+Host: nginx.org
+HTTP Service : Server: nginx/1.29.3
+HTTPS Service: Server: nginx/1.29.3
+FTP Service  : Unavailable
+FTPS Service : Unavailable
+Primary Guess: Server: nginx/1.29.3
+Response Time: 31.58 sec
+------------------------------------------------------------
 Host: speedtest.tele2.net
 HTTP Service : Server: nginx
-HTTPS Service: Server: nginx
+HTTPS Service: Unavailable
 FTP Service  : Unavailable
-Response Time: 14.41 sec
-----------------------------------
+FTPS Service : Unavailable
+Primary Guess: Server: nginx
+Response Time: 21.38 sec
+------------------------------------------------------------
+Host: test.rebex.net
+HTTP Service : Server: Microsoft-IIS/10.0
+HTTPS Service: Server: Microsoft-IIS/10.0
+FTP Service  : Welcome to test.rebex.net!
+FTPS Service : Welcome to test.rebex.net!
+Primary Guess: Server: Microsoft-IIS/10.0
+Response Time: 2.62 sec
+------------------------------------------------------------
+
+Performance Summary
+Total Hosts Scanned: 7
+Total Scan Duration: 122.16 sec
+Average Per-Host Latency: 37.05 sec
+Throughput: 0.06 hosts/sec
+Identification Success Rate: 85.71% (6/7)
+
+Strict Accuracy: 100.0% (6/6 labeled hosts matched).

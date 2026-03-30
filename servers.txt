@@ -4,3 +4,4 @@ httpbin.org
 test.rebex.net
 ftp.debian.org
 speedtest.tele2.net
+144.24.100.167
